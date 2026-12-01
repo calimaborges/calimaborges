@@ -1,0 +1,41 @@
+* Elements of Style
+This essay is my perspective on "The Elements of Style" /by William Strunk and E. B. White/.
+
+** Introduction
+Omit needless words. A sentence should contain no unnecessary words, a paragraph no unnecessary sentences, for the same reason that a drawing should have no unnecessary lines and a machine no unnecessary parts. Importantly, this doesn't mean every sentence must be short or lack detail; it means every word present must serve a distinct purpose.
+
+** Elementary Rules of Usage
+1. Form the possessive singular of nouns by adding *'s*.
+   Follow this rule whatever the final consonant. Exceptions are the possessives of ancient proper names ending in /-es/ and /-is/, the possessive /Jesus'/, and such forms as /for conscience' sake, for righteouness' sake/. But such forms as /Moses' Laws/, /Isis' temple/ are commonly replaced by:
+   - the laws of Moses
+   - the temple of Isis
+   The pronominal possessive /hers/, /its/, /theirs/, /yours/, and /ours/ have no apostrophe. Indefinite pronouns, however, use the apostrophe to show possession.
+   - one's rights
+   - somebody else's umbrella
+
+2. In a series of three or more terms with a single conjuction, use a comma after each term except the last.
+   Thus write,
+   - red, white, and blue
+   - gold, silver, or copper
+   - He opened the letter, read it, and made a note of its contents.
+
+3. Enclose parenthetic expression between commas.
+   - The best way to see a country, unless you are pressed for time, is to travel on foot.
+   Dates usually contain parenthetic words or figures. Punctuate as follows:
+   - February to July, 1992
+   - Wednesday, November 14, 1990
+   - Note that it is customary to omit the comma in *6 April 1988*
+   A name or a title in direct address is parenthetic.
+   - If, Sir, you refuse, I cannot predict what will happen.
+   - Well, Susan, this is a fine mess you are in.
+   The abbreviations /etc./, /i.e/, and /e.g./, the abbreviations for academic degrees, and titles that follow a name are parenthetic:
+   - Letters, packages, etc. should go here.
+   - Horace Fulsome, Ph.D., presided.
+   - Rachel Simons, Attorney
+   - The Reverand Harry Lang, S.J.
+   No comma, however, should separate a noun from a restrictive term of identification.
+   - Billy the Kid
+   - The novelist Jane Austen
+   - William the Conqueror
+   - The poet Sappho
+     
